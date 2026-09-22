@@ -1,0 +1,18 @@
+{
+  "name": "@superinstance/jev-gan-cli",
+  "version": "0.1.0",
+  "description": "Unified CLI for the JEV-GAN family of tools",
+  "main": "index.js",
+  "bin": {
+    "jev": "./bin/jev.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": ["jev", "gan", "cli", "substrate", "multi-model"],
+  "author": "Casey DiGennaro",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@superinstance/jev-diffusion": "^0.1.0"
+  }
+}
